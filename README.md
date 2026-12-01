@@ -22,7 +22,7 @@ O MTR Diag faz testes de rota (MTR: traceroute + ping contínuo em cada salto), 
 **Diagnóstico automático**
 - Diferencia **perda real** (que continua até o destino) de **perda aparente** (roteador que só limita respostas de ping).
 - Confirmação ciclo a ciclo: mostra se o salto suspeito perdeu os mesmos pacotes que o destino.
-- Aponta o trecho: rede local, Wi-Fi fraco, provedor do cliente, interconexão entre operadoras, IX.
+- Aponta o trecho: rede local, Wi-Fi fraco ou **canal Wi-Fi congestionado** (com sugestão de canal), provedor do cliente, interconexão entre operadoras, IX.
 - Destino que bloqueia ping: testa portas TCP e informa se o equipamento está online.
 - Teste de MTU (PPPoE, túneis, VPN).
 
@@ -33,7 +33,7 @@ O MTR Diag faz testes de rota (MTR: traceroute + ping contínuo em cada salto), 
 **Para o dia a dia do suporte**
 - **Vários IPs de uma vez**, com relatório consolidado.
 - **Histórico** de todos os testes: reabrir, comparar e gerar o PDF de novo.
-- **Monitoramento**: clientes verificados a cada X minutos, com alerta quando há problema, disponibilidade e **relatório mensal** (SLA).
+- **Monitoramento**: clientes verificados a cada X minutos, com alerta no Windows e **no Telegram** quando há problema, disponibilidade e **relatório mensal** (SLA).
 - **App de teste para o cliente**: um programa pequeno (≈75 KB) que você envia ao cliente. Ele testa a conexão a partir da casa/empresa dele, informa se está no Wi-Fi e com qual sinal, e devolve um arquivo `.mtrdiag` que abre direto no MTR Diag.
 - Tema escuro e claro.
 
