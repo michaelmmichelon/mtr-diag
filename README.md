@@ -1,12 +1,12 @@
-# MTR Diag
+# M3 MTR
 
 **Diagnóstico de rota e perda de pacotes para Windows, com relatório em PDF pronto para o cliente.**
 
-O MTR Diag faz testes de rota (MTR: traceroute + ping contínuo em cada salto), identifica **onde** está a perda de pacotes, a latência ou a instabilidade e gera um relatório claro para enviar ao cliente.
+O M3 MTR faz testes de rota (MTR: traceroute + ping contínuo em cada salto), identifica **onde** está a perda de pacotes, a latência ou a instabilidade e gera um relatório claro para enviar ao cliente.
 
 ## ⬇️ Download
 
-**[Baixar a versão mais recente](https://github.com/michaelmmichelon/mtr-diag/releases/latest)**: na página do release, baixe o arquivo `MTRDiag-Setup-x.y.z.exe` e execute.
+**[Baixar a versão mais recente](https://github.com/michaelmmichelon/mtr-diag/releases/latest)**: na página do release, baixe o arquivo `M3MTR-Setup-x.y.z.exe` e execute.
 
 - Windows 10 ou 11 (64 bits). Não precisa instalar nada além do próprio programa.
 - Na primeira execução, o Windows pode mostrar *"O Windows protegeu o computador"*, porque o instalador não tem assinatura digital. Clique em **Mais informações → Executar assim mesmo**.
@@ -34,8 +34,8 @@ O MTR Diag faz testes de rota (MTR: traceroute + ping contínuo em cada salto), 
 - **Vários IPs de uma vez**, com relatório consolidado.
 - **Histórico** de todos os testes: reabrir, comparar e gerar o PDF de novo.
 - **Monitoramento**: clientes verificados a cada X minutos, com alerta no Windows e **no Telegram** quando há problema, disponibilidade e **relatório mensal** (SLA).
-- **App de teste para o cliente**: um programa pequeno (≈75 KB) que você envia ao cliente. Ele testa a conexão a partir da casa/empresa dele, informa se está no Wi-Fi e com qual sinal, e devolve um arquivo `.mtrdiag` que abre direto no MTR Diag.
-- Tema escuro e claro.
+- **App de teste para o cliente**: um programa pequeno (≈75 KB) que você envia ao cliente. Ele testa a conexão a partir da casa/empresa dele, informa se está no Wi-Fi e com qual sinal, e devolve um arquivo `.mtrdiag` que abre direto no M3 MTR.
+- Visual M3: menu lateral, tema escuro (cinza com destaque laranja) e tema claro.
 
 ## Privacidade
 
